@@ -1,0 +1,6 @@
+Project Name,Importance Score,Complexity Score,Security Score,Domain Relevance Score,Team Size,Required Expertise,Number of Features,Required Team Size,Available Expertise,Available Features,Available Time,Required Time,Available Budget,Required Budget
+Student Management System,9,5,7,9,5,7,8,4,8,10,12,10,18000,15000
+Hospital Management System,10,9,10,8,4,10,12,8,5,6,8,16,18000,40000
+Library Management System,3,8,3,4,3,5,3,3,4,4,10,8,8000,10000
+Online Food Delivery System,6,10,5,5,6,9,8,5,8,12,14,14,30000,28000
+College Attendance System,8,4,6,10,4,6,7,4,6,9,9,9,14000,13000
